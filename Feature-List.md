@@ -31,7 +31,7 @@
 * All users can pan and zoom in and out of the flowchart grid.
 * All users can choose a landscape or portrait grid.
 
-## 7. Storage Platform Saving
-* Logged in users can save flowcharts to common storage platforms (Drive, OneDrive, DropBox)
+## 7. Third-Party Integration
+* Logged in users can save flowcharts to common storage platforms (Google Drive, OneDrive, DropBox)
 
 
