@@ -11,7 +11,7 @@
 * Logged in users can edit and delete their new or saved flowcharts.
 
 ## 3. Flowchart Symbols
-* Visitors can create, edit, and delete symbols from their session flowchart.
+* All users can create, edit, and delete symbols from their session flowchart.
 * Logged in users can create, edit, and delete symbols from new or saved flowcharts.
 * Basic symbols include terminator(oval), process(rectangle), decision(diamond), and data(parallelogram).
 
