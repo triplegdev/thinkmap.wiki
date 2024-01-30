@@ -35,6 +35,6 @@
 * Logged in users can save flowcharts to common storage platforms (Google Drive, OneDrive, DropBox)
 
 ## 8. Real-Time Collaboration
-* Logged in users can add team members to their flowcharts for real-time collaboration.
+* Logged in users can add team members to their flowcharts for live editing.
 
 
