@@ -32,6 +32,6 @@
 * All users can choose a landscape or portrait grid.
 
 ## 7. Storage Platform Saving
-* Logged in users can save to common storage platforms (Drive, OneDrive, DropBox)
+* Logged in users can save flowcharts to common storage platforms (Drive, OneDrive, DropBox)
 
 
