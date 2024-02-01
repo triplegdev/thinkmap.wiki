@@ -12,7 +12,7 @@
 * DELETE /api/flowcharts/{flowchart_id}
 
 
-### symbols routes
+### symbols routes (flowcharts)
 * GET /api/flowcharts/{flowchart_id}/symbols
 * POST /api/flowcharts/{flowchart_id}/symbols
 
@@ -21,7 +21,7 @@
 * DELETE /api/flowcharts/{flowchart_id}/symbols/{symbol_id}
 
 
-### directional flows routes
+### directional flows routes (flowcharts)
 * GET /api/flowcharts/{flowchart_id}/directional-flows
 * POST /api/flowcharts/{flowchart_id}/directional-flows
 
@@ -30,14 +30,14 @@
 * DELETE /api/flowcharts/{flowchart_id}/directional-flows/{flow_id}
 
 
-### symbol format routes
+### symbol format routes (flowcharts)
 * GET /api/flowcharts/{flowchart_id}/symbols/{symbol_id}/format
 * POST /api/flowcharts/{flowchart_id}/symbols/{symbol_id}/format
 * PUT /api/flowcharts/{flowchart_id}/symbols/{symbol_id}/format
 * DELETE /api/flowcharts/{flowchart_id}/symbols/{symbol_id}/format
 
 
-### grid control routes
+### grid control routes (flowcharts)
 * GET /api/flowcharts/{flowchart_id}/grid-controls
 * POST /api/flowcharts/{flowchart_id}/grid-controls
 
@@ -46,7 +46,7 @@
 * DELETE /api/flowcharts/{flowchart_id}/grid-controls/{grid_id}
 
 
-### integration routes
+### integration routes (users)
 * GET /api/users/{user_id}/integrations
 * POST /api/users/{user_id}/integrations
 
@@ -55,7 +55,7 @@
 * DELETE /api/users/{user_id}/integrations/{integration_id}
 
 
-### collaboration routes
+### collaboration routes (flowcharts)
 * POST /api/flowcharts/{flowchart_id}/collaboration/invite
 
 * POST or PUT /api/flowcharts/{flowchart_id}/collaboration/{invitation_id}/response
