@@ -1,4 +1,5 @@
 ### users routes
+* GET /api/users/{user_id}/account
 * PUT /api/users/{user_id}/account
 
 * GET /api/users/{user_id}/flowcharts
