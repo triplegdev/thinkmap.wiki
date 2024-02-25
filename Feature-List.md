@@ -1,18 +1,18 @@
 ## 1. New account creation, log in, log out
 * Users can sign up, log in, and log out.
-* Users can't use certain features without logging in (saving flowcharts, editing account information).
-* Logged in users can edit their account information including username, email, password, and avatar image.
-* Logged out users are directed to the homepage where they are prompted to create a flowchart
+* Users can edit their account information including username, email, password, and avatar image.
+* Users are directed to the homepage where they are prompted to create a flowchart.
 
 ## 2. Flowcharts
-* All users can create flowcharts.
-* Logged in users can save their flowcharts.
-* Logged in users can see a list of their saved flowcharts.
-* Logged in users can edit and delete their new or saved flowcharts.
+* Users can create flowcharts (click + button)
+* Users can edit the title of their flowchart (double click to edit title on the left panel)
+* Users can see a list of their saved flowcharts (on the right panel)
+* Users can delete their new or saved flowcharts (click the trash icon when hovering over flowchart in list)
 
 ## 3. Flowchart Symbols
-* Visitors can create, edit, and delete symbols from their session flowchart.
-* Logged in users can create, edit, and delete symbols from new or saved flowcharts.
+* Users can create/add symbols to their flowchart (click respective symbol button on the left panel)
+* Users can edit symbol position and text (double click to edit text)
+* Users delete symbols from new or saved flowcharts (select symbol and press delete/backspace)
 * Basic symbols include terminator(oval), process(rectangle), decision(diamond), and data(parallelogram).
 
 ## 4. Flowchart Directional Flows (Arrows)
