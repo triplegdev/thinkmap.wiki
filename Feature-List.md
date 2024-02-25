@@ -11,7 +11,7 @@
 
 ## 3. Flowchart Symbols
 * Users can create/add symbols to their flowchart (click respective symbol button on the left panel)
-* Users can edit symbol position and text (double click to edit text)
+* Users can edit symbol position and text (double click symbol to edit text)
 * Users delete symbols from new or saved flowcharts (select symbol and press delete/backspace)
 * Basic symbols include terminator(oval), process(rectangle), decision(diamond), and data(parallelogram).
 
